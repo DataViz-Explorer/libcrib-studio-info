@@ -22,4 +22,4 @@ Add-on pack licenses are for personal use only and not for commercial use. The l
 
 ## Rights
 
-© 2026 DataViz Explorer. All rights reserved. LibCrib, LibCrib Studio and DataViz Explorer names, images, logos, icons and designs are intellectual property of DataViz Explorer.
+© 2026 DataViz Explorer. All rights reserved. LibCrib, LibCrib Studio and DataViz Explorer names, images, logos, icons and designs are the intellectual property of DataViz Explorer.
