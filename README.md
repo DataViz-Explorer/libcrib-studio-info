@@ -8,7 +8,7 @@ Informational page only.
 
 **LibCrib Studio** is a private, local-first workspace for creating images, music and videos with your own tools. It runs as a browser app and as a desktop app.
 
-**LibCrib eLibrary** is a separate web app from DataViz Explorer.
+**LibCrib eLibrary** is a separate web app from LibCrib Studio.
 
 ## Publisher
 
